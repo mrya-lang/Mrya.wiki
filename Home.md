@@ -6,4 +6,4 @@
 - [Getting Started](Getting-Started.md)
 - [Syntax Overview](Syntax-Overview.md)
 - [Standard Library](Standard-Library.md)
-- [License](lICENSE.md)
+- [License](LICENSE.md)
