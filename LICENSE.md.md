@@ -1,7 +1,7 @@
 # Myra License
 
 Copyright © 2025 [https://sharkblocks00.com/myra-lang] - (https://github.com/SharkBlocks00)
-Permission is hereby granted, free of charge, to any person obtaining a copy of the Myra programming language and its associated software, documentation, or tools (the "Software"), to use tje Software for any purpose, including commercial and non-commercial applications.
+Permission is hereby granted, free of charge, to any person obtaining a copy of the Myra programming language and its associated software, documentation, or tools (the "Software"), to use the Software for any purpose, including commercial and non-commercial applications.
 Redistribution and modification of the Software are permitted **only** under the following conditions:
 1. **Attribution Required**
    All origional copyright notices, author attributions, branding, and refrences to "Mrya" must be retained in both source and binary forms.
