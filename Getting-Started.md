@@ -45,7 +45,7 @@ This feature will let you run any Mrya program easily without calling the Python
 ## Next Steps
 
 - Modify the examples/hello.mrya file to try out Mrya's variable declarations and output commands.
-- Explore the [Language Syntax](https://github.com/sharkblocks00/mrya/wiki/language_syntax) page for more details.
+- Explore the [Language Syntax](https://github.com/sharkblocks00/mrya/wiki/language-syntax) page for more details.
 - Follow the repository for updates and new releases.
 
 ---
