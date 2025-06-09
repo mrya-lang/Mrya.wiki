@@ -24,6 +24,7 @@ Currently, Mrya runs through a Python script called `mrya_main.py`.
 
   ```bash
   python mrya_main.py
+  ```
 
 This will run the example file located at examples/hello.mrya. Feel free to open and edit this file to experiment with Mrya.
 
