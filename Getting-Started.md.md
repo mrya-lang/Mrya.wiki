@@ -36,6 +36,7 @@ Soon, Mrya will support running .mrya files directly from the command line. For 
 
  ```bash
  mrya your_file_name.mrya
+ ```
 
 This feature will let you run any Mrya program easily without calling the Python script.
 
