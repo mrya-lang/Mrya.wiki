@@ -4,8 +4,8 @@
 
 ## Quick Links
 - [Getting Started](Getting-Started)
-- [Syntax Overview](Syntax-Overview.md)
-- [Standard Library](Standard-Library.md)
+- [Syntax Overview](Syntax-Overview)
+- [Standard Library](Standard-Library)
 - [License](LICENSE.md)
 
 ## Why Mrya?
