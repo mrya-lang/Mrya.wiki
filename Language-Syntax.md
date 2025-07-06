@@ -73,6 +73,30 @@ output(myVar)
 
 ---
 
+## Inputs
+
+Inputs are declared using `request()`
+
+### Syntax
+
+```mrya
+let variable = request("expression")
+```
+
+- `expression` can be a variable previously declared. 
+- You can also use request() inside an output().
+
+### Example
+
+```mrya
+let color = request("What's your favorite color? ")
+let food = request("Favorite food? ")
+output("You like " + color + " and eat " + food + ".")
+``` 
+
+---
+
+
 ## Notes
 
 - Currently, Mrya supports only variable declarations, output commands and functions.
