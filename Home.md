@@ -6,7 +6,7 @@
 - [Getting Started](Getting-Started)
 - [Syntax Overview](Syntax-Overview)
 - [Standard Library](Standard-Library)
-- [License](LICENSE.md)
+- [License](LICENSE)
 
 ## Why Mrya?
 - Lightweight syntax
@@ -14,4 +14,4 @@
 - High readablity
 - Easy to embed and extend
 
-> Mrya is free to use - attribution required, no false claiming or rebranding allowed. See the [License](LICENSE.md) for more info.
+> Mrya is free to use - attribution required, no false claiming or rebranding allowed. See the [License](LICENSE) for more info.
