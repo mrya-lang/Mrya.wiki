@@ -4,7 +4,7 @@
 
 ## Quick Links
 - [Getting Started](Getting-Started)
-- [Syntax Overview](Syntax-Overview)
+- [Syntax Overview](Language-Syntax)
 - [Standard Library](Standard-Library)
 - [License](LICENSE)
 
