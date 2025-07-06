@@ -35,7 +35,7 @@ Mrya outputs text or variable values using the output() command.
 output(expression)
 ```
 
-- `expression` can be a string literal or a variable.
+- `expression` can be a string literal, a variable or a concatenated string.
 
 ### Example
 
@@ -46,10 +46,37 @@ output(greeting)
 
 ---
 
+## Functions
+
+Functions are declared using func functionname = define() 
+
+### Syntax
+
+```mrya
+func greet = define(who) {
+    output("Hello " + who)
+}
+```
+
+- Functions do return values using `return` inside the function, therefore you can do let member = greet("Member"), functions also support variables in the define() section and will become more useful after if statements and user input are added.
+
+### Example
+
+```mrya 
+func giveNumber = define(num) {
+    return num
+}
+
+let myVar = giveNumber(42)
+output(myVar)
+```
+
+---
+
 ## Notes
 
-- Currently, Mrya supports only variable declarations and output commands.
-- Expressions inside output() must be a simple variable or a string literal.
+- Currently, Mrya supports only variable declarations, output commands and functions.
+- Expressions inside output() can be concatenated expressions.
 - Future versions will include expressions, arithmetic, conditionals, and loops.
 
 ---
