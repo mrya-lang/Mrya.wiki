@@ -96,13 +96,4 @@ output("You like " + color + " and eat " + food + ".")
 
 ---
 
-
-## Notes
-
-- Currently, Mrya supports only variable declarations, output commands and functions.
-- Expressions inside output() can be concatenated expressions.
-- Future versions will include expressions, arithmetic, conditionals, and loops.
-
----
-
 If you have any further questions or suggestions, please open an issue!
